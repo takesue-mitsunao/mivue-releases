@@ -10,6 +10,7 @@ Get the latest ZIP from [Releases](https://github.com/takesue-mitsunao/mivue-rel
 
 - `MIvue-1.1.3-windows-x64.zip` (GUI version, Windows 10/11, 64-bit)
 - `MIvue-cli-1.1.3-windows-x64.zip` (command-line version, Windows 10/11, 64-bit)
+- `MIvue-cli-1.1.3-linux-x64.tar.gz` (command-line version, Linux x86_64, glibc 2.39 or later)
 
 For the GUI version, extract the ZIP and run `MIvue\MIvue.exe`. No installation is required.
 The command-line version can be set up by an AI agent: have your agent read [AGENT_SETUP.md](AGENT_SETUP.md). Command syntax is summarized in [COMMAND_REFERENCE.md](COMMAND_REFERENCE.md) (in Japanese).

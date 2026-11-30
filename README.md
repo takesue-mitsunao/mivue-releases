@@ -10,6 +10,7 @@ English version: [README.en.md](README.en.md)
 
 - `MIvue-1.1.3-windows-x64.zip`（GUI 版、Windows 10/11、64bit）
 - `MIvue-cli-1.1.3-windows-x64.zip`（コマンドライン版、Windows 10/11、64bit）
+- `MIvue-cli-1.1.3-linux-x64.tar.gz`（コマンドライン版、Linux x86_64、glibc 2.39 以降）
 
 GUI 版は ZIP を展開し、`MIvue\MIvue.exe` を起動します。インストールは不要です。
 コマンドライン版は、AI エージェントにセットアップさせることができます。手順は [AGENT_SETUP.md](AGENT_SETUP.md) をエージェントに読ませてください。コマンドの書式は [COMMAND_REFERENCE.md](COMMAND_REFERENCE.md) にまとめています。
